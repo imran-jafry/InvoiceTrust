@@ -82,9 +82,11 @@ def extract_invoice_fields(text):
         "tax": find_value(
             r"(?:tax|gst)\s*[:\-]?\s*[₹$]?\s*([\d,]+\.?\d*)"
         ),
+       
         "total": find_value(
-    r"(?im)^\s*(?:grand\s*total|total\s*due|invoice\s*total|amount\s*payable)\s*[:\-]?\s*[₹$]?\s*([\d,]+\.?\d*)"
+              r"(?im)^\s*(?:grand\s*total|total\s*due|invoice\s*total|amount\s*payable|total)\s*[:\-]?\s*[₹$]?\s*([\d,]+\.?\d*)"
         )
+
     }
 
 
