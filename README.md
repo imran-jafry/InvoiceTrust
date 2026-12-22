@@ -11,7 +11,9 @@ Instead of manually retyping invoice information, a clerk can upload an invoice,
 ## Live Demo
 
 **Try InvoiceTrust:** https://invoicetrust-mgjzyz5nyeagyc7xqzvaq8.streamlit.app/
+
 **Demo video:** https://drive.google.com/file/d/1uTGWSsV5Qs6CE7mf_PfxSlGW7yKvxuLv/view?usp=sharing
+
 **Source Code:** Available in this GitHub repository.
 
 ## The Problem
